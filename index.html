@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Elemanları</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+   
+        }
+
+        .container {
+            width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        pre {
+            background-color: #eee;
+            padding: 10px;
+
+            overflow-x: auto;
+        }
+
+        .output {
+            background-color: #fafafa;
+            padding: 10px;
+
+            margin-top: 10px;
+        }
+
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+
+        input, textarea, select, button {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>HTML Form Elemanları</h1>
+
+
+    <h2>1. form</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Kullanıcıdan alınan verileri sunucuya göndermek için kullanılır.
+    </p>
+
+    <p><b>Nasıl kullanılır?</b></p>
+    <pre>
+&lt;form&gt;
+    Form elemanları buraya yazılır
+&lt;/form&gt;
+    </pre>
+
+    <p><b>Ekran çıktısı:</b></p>
+    <div class="output">
+        <form>Form alanı</form>
+    </div>
+
+
+    <h2>2. input (type="text")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Kullanıcıdan kısa metin bilgisi almak için kullanılır.
+    </p>
+
+    <p><b>Nasıl kullanılır?</b></p>
+    <pre>
+&lt;input type="text"&gt;
+    </pre>
+
+    <p><b>Ekran çıktısı:</b></p>
+    <div class="output">
+        <input type="text">
+    </div>
+
+    <h2>3. input (type="password")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Şifre girişi için kullanılır, yazılan karakterler gizlenir.
+    </p>
+
+    <pre>
+&lt;input type="password"&gt;
+    </pre>
+
+    <div class="output">
+        <input type="password">
+    </div>
+
+    <h2>4. input (type="email")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        E-posta adresi almak için kullanılır.
+    </p>
+
+    <pre>
+&lt;input type="email"&gt;
+    </pre>
+
+    <div class="output">
+        <input type="email">
+    </div>
+
+    <h2>5. input (type="number")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Sayısal veri almak için kullanılır.
+    </p>
+
+    <pre>
+&lt;input type="number"&gt;
+    </pre>
+
+    <div class="output">
+        <input type="number">
+    </div>
+
+
+    <h2>6. input (type="radio")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Birden fazla seçenekten sadece birinin seçilmesini sağlar.
+    </p>
+
+    <pre>
+&lt;input type="radio" name="secim"&gt; Seçenek 1
+&lt;input type="radio" name="secim"&gt; Seçenek 2
+    </pre>
+
+    <div class="output">
+        <input type="radio" name="secim"> Seçenek 1
+        <input type="radio" name="secim"> Seçenek 2
+    </div>
+
+    <h2>7. input (type="checkbox")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Birden fazla seçeneğin aynı anda seçilmesini sağlar.
+    </p>
+
+    <pre>
+&lt;input type="checkbox"&gt; Spor
+    </pre>
+
+    <div class="output">
+        <input type="checkbox"> Spor
+    </div>
+
+
+    <h2>8. input (type="file")</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Dosya yüklemek için kullanılır.
+    </p>
+
+    <pre>
+&lt;input type="file"&gt;
+    </pre>
+
+    <div class="output">
+        <input type="file">
+    </div>
+
+    <h2>9. textarea</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Uzun metin girişi için kullanılır.
+    </p>
+
+    <pre>
+&lt;textarea rows="4" cols="40"&gt;&lt;/textarea&gt;
+    </pre>
+
+    <div class="output">
+        <textarea rows="4" cols="40"></textarea>
+    </div>
+
+    <h2>10. select ve option</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Açılır liste oluşturur.
+    </p>
+
+    <pre>
+&lt;select&gt;
+    &lt;option&gt;İstanbul&lt;/option&gt;
+&lt;/select&gt;
+    </pre>
+
+    <div class="output">
+        <select>
+            <option>İstanbul</option>
+            <option>Ankara</option>
+        </select>
+    </div>
+
+
+    <h2>11. button</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Form işlemleri için buton oluşturur.
+    </p>
+
+    <pre>
+&lt;button type="submit"&gt;Gönder&lt;/button&gt;
+    </pre>
+
+    <div class="output">
+        <button>Gönder</button>
+    </div>
+
+    <h2>12. label</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Form elemanlarını açıklamak için kullanılır.
+    </p>
+
+    <pre>
+&lt;label&gt;Ad:&lt;/label&gt;
+&lt;input type="text"&gt;
+    </pre>
+
+    <div class="output">
+        <label>Ad:</label>
+        <input type="text">
+    </div>
+
+    <h2>13. fieldset ve legend</h2>
+    <p><b>Ne işe yarar?</b><br>
+        Form elemanlarını gruplamak için kullanılır.
+    </p>
+
+    <pre>
+&lt;fieldset&gt;
+    &lt;legend&gt;Bilgiler&lt;/legend&gt;
+&lt;/fieldset&gt;
+    </pre>
+
+    <div class="output">
+        <fieldset>
+            <legend>Bilgiler</legend>
+            <input type="text">
+        </fieldset>s
+    </div>
+
+</div>
+
+</body>
+</html>
